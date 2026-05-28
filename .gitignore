@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log
+
+# CDK
+cdk.out/
+cdk.context.json
+cdk.context.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local
